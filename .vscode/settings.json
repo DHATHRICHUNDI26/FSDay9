@@ -1,0 +1,5 @@
+{
+    "python.analysis.extraPaths": [
+        "./Day9Lab/src"
+    ]
+}
