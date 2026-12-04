@@ -1,0 +1,14 @@
+[
+    {
+        "ticket_id": 101,
+        "title": "Login issue",
+        "description": "Unable to log in to the application",
+        "status": "open"
+    },
+    {
+        "ticket_id": 102,
+        "title": "Payment issue",
+        "description": "Payment transaction failed",
+        "status": "in_progress"
+    }
+]
